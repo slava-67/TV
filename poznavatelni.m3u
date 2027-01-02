@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
-#EXTINF:-1,🚦❄️29.12.2026|04-30|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️02.01.2027|18-07|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -196,3 +196,148 @@ http://91.205.196.18:8000/play/a029
 http://91.205.196.18:8000/play/a02a
 #EXTINF:-1 group-title="SMAYL",КУХНЯ ТВ 
 http://91.205.196.18:8000/play/a02b
+
+#EXTINF:0,Discovery Channel HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/2005/hlsx/pl.m3u8
+#EXTINF:0,Investigation Discovery HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/51073/hlsx/pl.m3u8
+#EXTINF:0,Discovery Science HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/59942/hlsx/pl.m3u8
+#EXTINF:0,DTX HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/27/hlsx/pl.m3u8
+#EXTINF:0,Nat Geo Wild HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/2004/hlsx/pl.m3u8
+#EXTINF:0,National Geographic HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/2007/hlsx/pl.m3u8
+#EXTINF:0,Animal Planet HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/32795/hlsx/pl.m3u8
+#EXTINF:0,В мире животных HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/1659/hlsx/pl.m3u8
+#EXTINF:0,Домашние животные
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/49841/hlsx/pl.m3u8
+#EXTINF:0,Приключения HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/1665/hlsx/pl.m3u8
+#EXTINF:0,Космический HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/1669/hlsx/pl.m3u8
+#EXTINF:0,Viju Explore HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63941/hlsx/pl.m3u8
+#EXTINF:0,Viju Nature HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/61953/hlsx/pl.m3u8
+#EXTINF:0,Viju Planet HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/620957/hlsx/pl.m3u8
+#EXTINF:0,Viju History HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/37742/hlsx/pl.m3u8
+#EXTINF:0,History HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/45221/hlsx/pl.m3u8
+#EXTINF:0,H2 HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/47392/hlsx/pl.m3u8
+#EXTINF:0,Моя Планета
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/90/hlsx/pl.m3u8
+#EXTINF:0,Живая планета
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/33/hlsx/pl.m3u8
+#EXTINF:0,DocuBox HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/56228/hlsx/pl.m3u8
+#EXTINF:0,Большая Азия
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/25699/hlsx/pl.m3u8
+#EXTINF:0,Моя стихия
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/32947/hlsx/pl.m3u8
+#EXTINF:0,Galaxy
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/18030/hlsx/pl.m3u8
+#EXTINF:0,Наука 2.0
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/50/hlsx/pl.m3u8
+#EXTINF:0,Travel channel HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/43872/hlsx/pl.m3u8
+#EXTINF:0,Глазами Туриста
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/109/hlsx/pl.m3u8
+#EXTINF:0,Travel+Adventure HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/44662/hlsx/pl.m3u8
+#EXTINF:0,Поехали! HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/31962/hlsx/pl.m3u8
+#EXTINF:0,RTG
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/117/hlsx/pl.m3u8
+#EXTINF:0,Da Vinci
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/85/hlsx/pl.m3u8
+#EXTINF:0,Мужской
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/33482/hlsx/pl.m3u8
+#EXTINF:0,Дикая Охота HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/18027/hlsx/pl.m3u8
+#EXTINF:0,Дикая Рыбалка HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/18028/hlsx/pl.m3u8
+#EXTINF:0,Охотник и рыболов HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/1658/hlsx/pl.m3u8
+#EXTINF:0,Охота и Рыбалка
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/43737/hlsx/pl.m3u8
+#EXTINF:0,Дикий
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/34/hlsx/pl.m3u8
+#EXTINF:0,Диалоги о рыбалке
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/18031/hlsx/pl.m3u8
+#EXTINF:0,Трофей
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/18001/hlsx/pl.m3u8
+#EXTINF:0,Терра
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/18004/hlsx/pl.m3u8
+#EXTINF:0,Наука
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/18005/hlsx/pl.m3u8
+#EXTINF:0,Фауна
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/18006/hlsx/pl.m3u8
+#EXTINF:0,Живая природа HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/18029/hlsx/pl.m3u8
+#EXTINF:0,MM Live Planet HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/62401/hlsx/pl.m3u8
+#EXTINF:0,MM Experiment HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/73880/hlsx/pl.m3u8
+#EXTINF:0,MM Открытия HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/33601/hlsx/pl.m3u8
+#EXTINF:0,MM Микромир HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/71095/hlsx/pl.m3u8
+#EXTINF:0,MM Макромир HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/85772/hlsx/pl.m3u8
+#EXTINF:0,MM Мегамир HD
+#EXTGRP:Познавательные
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/67719/hlsx/pl.m3u8

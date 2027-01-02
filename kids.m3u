@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
-#EXTINF:-1,🚦❄️29.12.2026|04-30|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️02.01.2027|18-07|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -208,3 +208,162 @@ https://live.uspeh.my/8768/video.m3u8?token=CnzFfhGywnYLtwQr
 https://live.uspeh.my/9086/video.m3u8?token=CnzFfhGywnYLtwQr
 
 
+#EXTINF:0,Мультиландия
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/603/hlsx/pl.m3u8
+#EXTINF:0,Мульт
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/35/hlsx/pl.m3u8
+#EXTINF:0,Мультимузыка
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/11089/hlsx/pl.m3u8
+#EXTINF:0,Тип Топ HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/45223/hlsx/pl.m3u8
+#EXTINF:0,СТС Kids
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/76387/hlsx/pl.m3u8
+#EXTINF:0,В гостях у сказки
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/105/hlsx/pl.m3u8
+#EXTINF:0,Чижик HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/52884/hlsx/pl.m3u8
+#EXTINF:0,Карусель
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/9/hlsx/pl.m3u8
+#EXTINF:0,СуперГерои
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/40091/hlsx/pl.m3u8
+#EXTINF:0,Лева HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/42298/hlsx/pl.m3u8
+#EXTINF:0,Капитан Фантастика
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/39876/hlsx/pl.m3u8
+#EXTINF:0,Рыжий
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/54383/hlsx/pl.m3u8
+#EXTINF:0,Ani
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/35285/hlsx/pl.m3u8
+#EXTINF:0,Cartoonito
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/94389/hlsx/pl.m3u8
+#EXTINF:0,Cartoon Network
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/30/hlsx/pl.m3u8
+#EXTINF:0,Nickelodeon HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/43366/hlsx/pl.m3u8
+#EXTINF:0,Nicktoons HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/28721/hlsx/pl.m3u8
+#EXTINF:0,Nick Jr.
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/43/hlsx/pl.m3u8
+#EXTINF:0,Nick Jr. LV
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/28948/hlsx/pl.m3u8
+#EXTINF:0,Tiji
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/77/hlsx/pl.m3u8
+#EXTINF:0,Gulli Girl
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/78/hlsx/pl.m3u8
+#EXTINF:0,JimJam
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/79/hlsx/pl.m3u8
+#EXTINF:0,FAN
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/37475/hlsx/pl.m3u8
+#EXTINF:0,Детский Мир
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/29984/hlsx/pl.m3u8
+#EXTINF:0,ПлюсПлюс HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/38725/hlsx/pl.m3u8
+#EXTINF:0,Пиксель HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/54621/hlsx/pl.m3u8
+#EXTINF:0,2x2
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/39/hlsx/pl.m3u8
+#EXTINF:0,BCU Kids HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/19020/hlsx/pl.m3u8
+#EXTINF:0,BCU Kids+ HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/19042/hlsx/pl.m3u8
+#EXTINF:0,BCU Little HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63441/hlsx/pl.m3u8
+#EXTINF:0,BCU Multserial HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/19021/hlsx/pl.m3u8
+#EXTINF:0,BCU Kids UHD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/22084/hlsx/pl.m3u8
+#EXTINF:0,Cineman Kids UHD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/47273/hlsx/pl.m3u8
+#EXTINF:0,Cartoons 90
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/65342/hlsx/pl.m3u8
+#EXTINF:0,Cartoons Short
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/33741/hlsx/pl.m3u8
+#EXTINF:0,Cartoons Big
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/32851/hlsx/pl.m3u8
+#EXTINF:0,КиноМульт
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/26293/hlsx/pl.m3u8
+#EXTINF:0,Mini Mini+
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/54830/hlsx/pl.m3u8
+#EXTINF:0,Teletoon+
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/62995/hlsx/pl.m3u8
+#EXTINF:0,Disney Channel HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/151635/hlsx/pl.m3u8
+#EXTINF:0,Disney Channel
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/38661/hlsx/pl.m3u8
+#EXTINF:0,Disney Junior
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/49952/hlsx/pl.m3u8
+#EXTINF:0,MM Tom and Jerry HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/97742/hlsx/pl.m3u8
+#EXTINF:0,MM Walt Disney HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/89276/hlsx/pl.m3u8
+#EXTINF:0,MM Honey HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/82631/hlsx/pl.m3u8
+#EXTINF:0,MM Lesson HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/89286/hlsx/pl.m3u8
+#EXTINF:0,MM Smile HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/80775/hlsx/pl.m3u8
+#EXTINF:0,MM USSR Мультфильм HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/87250/hlsx/pl.m3u8
+#EXTINF:0,MM USSR Сказки HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/83074/hlsx/pl.m3u8
+#EXTINF:0,MM Гриффины HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/72817/hlsx/pl.m3u8
+#EXTINF:0,MS TOONS HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/83349/hlsx/pl.m3u8
+#EXTINF:0,Gurinel Moldova
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/47730/hlsx/pl.m3u8
+#EXTINF:0,Super RTL HD
+#EXTGRP:Детские
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/151623/hlsx/pl.m3u8

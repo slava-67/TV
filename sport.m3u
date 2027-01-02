@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
-#EXTINF:-1,🚦❄️29.12.2026|04-30|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️02.01.2027|18-07|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 #EXTINF:-1 group-title="SPORT 🏆",X-Stream
@@ -345,3 +345,403 @@ http://91.205.196.18:8000/play/a02v
 http://91.205.196.18:8000/play/a02w
 #EXTINF:-1 group-title="SMAYL",VIASAT SPORT
 http://91.205.196.18:8000/play/a02y
+
+#EXTINF:0,Матч! HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/5/hlsx/pl.m3u8
+#EXTINF:0,Матч! Игра HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/47/hlsx/pl.m3u8
+#EXTINF:0,Матч! Арена HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/21/hlsx/pl.m3u8
+#EXTINF:0,Матч! Футбол 1 HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/52846/hlsx/pl.m3u8
+#EXTINF:0,Матч! Футбол 2 HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/35647/hlsx/pl.m3u8
+#EXTINF:0,Матч! Футбол 3 HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/48756/hlsx/pl.m3u8
+#EXTINF:0,Матч! Премьер HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/58793/hlsx/pl.m3u8
+#EXTINF:0,Матч! Страна HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/26338/hlsx/pl.m3u8
+#EXTINF:0,Матч! Планета
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/34117/hlsx/pl.m3u8
+#EXTINF:0,Футбол
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/54987/hlsx/pl.m3u8
+#EXTINF:0,Setanta Sports 1
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/45141/hlsx/pl.m3u8
+#EXTINF:0,Setanta Sports 2
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63626/hlsx/pl.m3u8
+#EXTINF:0,Setanta Sports Ukraine
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63945/hlsx/pl.m3u8
+#EXTINF:0,Setanta Sports Ukraine +
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/30727/hlsx/pl.m3u8
+#EXTINF:0,Setanta Sport Premium UA
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/82731/hlsx/pl.m3u8
+#EXTINF:0,Setanta Sport Moldova
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63395/hlsx/pl.m3u8
+#EXTINF:0,Setanta Sport KZ
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/29837/hlsx/pl.m3u8
+#EXTINF:0,Беларусь 5 HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/82294/hlsx/pl.m3u8
+#EXTINF:0,Спорт ТВ BY
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63652/hlsx/pl.m3u8
+#EXTINF:0,Окко Спорт
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/73732/hlsx/pl.m3u8
+#EXTINF:0,Окко Футбол
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63048/hlsx/pl.m3u8
+#EXTINF:0,Окко Прайм Спорт
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63719/hlsx/pl.m3u8
+#EXTINF:0,Окко Чемпионат
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/73620/hlsx/pl.m3u8
+#EXTINF:0,Eurosport 1 HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/49935/hlsx/pl.m3u8
+#EXTINF:0,Eurosport 2 HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/32273/hlsx/pl.m3u8
+#EXTINF:0,QSport League HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63340/hlsx/pl.m3u8
+#EXTINF:0,Qazsport HD (KZ)
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/62264/hlsx/pl.m3u8
+#EXTINF:0,Мяч HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/37738/hlsx/pl.m3u8
+#EXTINF:0,Большой Эфир HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/47720/hlsx/pl.m3u8
+#EXTINF:0,Динамо Киев
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/22981/hlsx/pl.m3u8
+#EXTINF:0,Sport 1 UA
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/74904/hlsx/pl.m3u8
+#EXTINF:0,Sport 2 UA
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/81695/hlsx/pl.m3u8
+#EXTINF:0,Sport 3 UA
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/33885/hlsx/pl.m3u8
+#EXTINF:0,Sport 4 UA
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/41885/hlsx/pl.m3u8
+#EXTINF:0,Sport 5 UA
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/43938/hlsx/pl.m3u8
+#EXTINF:0,UPL
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/98220/hlsx/pl.m3u8
+#EXTINF:0,Удар ТВ HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/84449/hlsx/pl.m3u8
+#EXTINF:0,MMA TV
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/86324/hlsx/pl.m3u8
+#EXTINF:0,FightBox HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/84249/hlsx/pl.m3u8
+#EXTINF:0,Матч! Боец HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/54482/hlsx/pl.m3u8
+#EXTINF:0,Бокс ТВ
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/11092/hlsx/pl.m3u8
+#EXTINF:0,Спорт HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63742/hlsx/pl.m3u8
+#EXTINF:0,Canal Plus Sport
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/33662/hlsx/pl.m3u8
+#EXTINF:0,Canal Plus Sport 2
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/55352/hlsx/pl.m3u8
+#EXTINF:0,Canal Plus Sport 3
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63534/hlsx/pl.m3u8
+#EXTINF:0,Canal Plus Sport 4
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/47762/hlsx/pl.m3u8
+#EXTINF:0,Polsat Sport 1 HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/52243/hlsx/pl.m3u8
+#EXTINF:0,Polsat Sport 2 HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/43228/hlsx/pl.m3u8
+#EXTINF:0,Canal Plus Sport 5
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/47723/hlsx/pl.m3u8
+#EXTINF:0,TVP Sport
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/27360/hlsx/pl.m3u8
+#EXTINF:0,Sport Klub
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/36283/hlsx/pl.m3u8
+#EXTINF:0,Eleven Sports 1
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/37729/hlsx/pl.m3u8
+#EXTINF:0,Eleven Sports 2
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63872/hlsx/pl.m3u8
+#EXTINF:0,Eleven Sports 3
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/37751/hlsx/pl.m3u8
+#EXTINF:0,Eleven Sports 4
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63260/hlsx/pl.m3u8
+#EXTINF:0,Sport 2 LT
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63526/hlsx/pl.m3u8
+#EXTINF:0,Silk Sport 1
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63505/hlsx/pl.m3u8
+#EXTINF:0,Silk Sport 2
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63515/hlsx/pl.m3u8
+#EXTINF:0,Silk Sport 3
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/65325/hlsx/pl.m3u8
+#EXTINF:0,1TV Sport (GE)
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63651/hlsx/pl.m3u8
+#EXTINF:0,Viju+ Sport HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/52938/hlsx/pl.m3u8
+#EXTINF:0,Волейбол ТВ
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/84629/hlsx/pl.m3u8
+#EXTINF:0,Старт Баскет
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/35252/hlsx/pl.m3u8
+#EXTINF:0,Старт
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/48630/hlsx/pl.m3u8
+#EXTINF:0,Старт Триумф
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/62319/hlsx/pl.m3u8
+#EXTINF:0,Хоккей HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/57364/hlsx/pl.m3u8
+#EXTINF:0,КХЛ Prime
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/1663/hlsx/pl.m3u8
+#EXTINF:0,КХЛ HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/49899/hlsx/pl.m3u8
+#EXTINF:0,КХЛ
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/36/hlsx/pl.m3u8
+#EXTINF:0,Vinter Sport
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/27941/hlsx/pl.m3u8
+#EXTINF:0,NHL HD
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/53037/hlsx/pl.m3u8
+#EXTINF:0,Суспільне Спорт
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/52093/hlsx/pl.m3u8
+#EXTINF:0,HD REX
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/1657/hlsx/pl.m3u8
+#EXTINF:0,Extreme Sports
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/901/hlsx/pl.m3u8
+#EXTINF:0,Драйв
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/11204/hlsx/pl.m3u8
+#EXTINF:0,Авто плюс
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/56/hlsx/pl.m3u8
+#EXTINF:0,Motowizja TV
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/64752/hlsx/pl.m3u8
+#EXTINF:0,RAI Sport (IT)
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/98327/hlsx/pl.m3u8
+#EXTINF:0,Golf Channel
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/26781/hlsx/pl.m3u8
+#EXTINF:0,Super Tennis
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/14942/hlsx/pl.m3u8
+#EXTINF:0,ORF Sport+
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/141578/hlsx/pl.m3u8
+#EXTINF:0,Sport 1 DE
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/161606/hlsx/pl.m3u8
+#EXTINF:0,CBC Sport (AZ)
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/78261/hlsx/pl.m3u8
+#EXTINF:0,Idman Sport (AZ)
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/41948/hlsx/pl.m3u8
+#EXTINF:0,VIP Sport 1
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/83459/hlsx/pl.m3u8
+#EXTINF:0,VIP Sport 2
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/84284/hlsx/pl.m3u8
+#EXTINF:0,VIP Sport 3
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/86169/hlsx/pl.m3u8
+#EXTINF:0,VIP Sport 4
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/89263/hlsx/pl.m3u8
+#EXTINF:0,VIP Sport 5
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/87263/hlsx/pl.m3u8
+#EXTINF:0,VIP Sport 6
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/93628/hlsx/pl.m3u8
+#EXTINF:0,VIP Sport 7
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/81638/hlsx/pl.m3u8
+#EXTINF:0,VIP Sport 8
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/73782/hlsx/pl.m3u8
+#EXTINF:0,VIP Sport 9
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/84718/hlsx/pl.m3u8
+#EXTINF:0,VIP Sport 10
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/93174/hlsx/pl.m3u8
+#EXTINF:0,VIP Sport 11
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/83853/hlsx/pl.m3u8
+#EXTINF:0,VIP Sport 12
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/89471/hlsx/pl.m3u8
+#EXTINF:0,VIP Sport 13
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/98106/hlsx/pl.m3u8
+#EXTINF:0,VIP Sport 14
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/96251/hlsx/pl.m3u8
+#EXTINF:0,VIP Sport 15
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/96227/hlsx/pl.m3u8
+#EXTINF:0,VIP Sport 16
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/99374/hlsx/pl.m3u8
+#EXTINF:0,VIP Sport 17
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/98478/hlsx/pl.m3u8
+#EXTINF:0,Betking Live 1
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/85829/hlsx/pl.m3u8
+#EXTINF:0,Betking Live 2
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/99367/hlsx/pl.m3u8
+#EXTINF:0,Betking Live 3
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/63553/hlsx/pl.m3u8
+#EXTINF:0,PIMPLE Sport 1
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/94184/hlsx/pl.m3u8
+#EXTINF:0,PIMPLE Sport 2
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/91692/hlsx/pl.m3u8
+#EXTINF:0,PIMPLE Sport 3
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/92663/hlsx/pl.m3u8
+#EXTINF:0,PIMPLE Sport 4
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/98362/hlsx/pl.m3u8
+#EXTINF:0,PIMPLE Sport 5
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/94739/hlsx/pl.m3u8
+#EXTINF:0,PIMPLE Sport 6
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/95465/hlsx/pl.m3u8
+#EXTINF:0,FINT Sport 1
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/94273/hlsx/pl.m3u8
+#EXTINF:0,FINT Sport 2
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/91736/hlsx/pl.m3u8
+#EXTINF:0,FINT Sport 3
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/96639/hlsx/pl.m3u8
+#EXTINF:0,FINT Sport 4
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/91647/hlsx/pl.m3u8
+#EXTINF:0,Sport 1 HD IL
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/72663/hlsx/pl.m3u8
+#EXTINF:0,Sport 2 HD IL
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/76184/hlsx/pl.m3u8
+#EXTINF:0,Sport 3 HD IL
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/71847/hlsx/pl.m3u8
+#EXTINF:0,Sport 4 HD IL
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/75827/hlsx/pl.m3u8
+#EXTINF:0,5 Live IL
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/64974/hlsx/pl.m3u8
+#EXTINF:0,5 Sport IL
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/62008/hlsx/pl.m3u8
+#EXTINF:0,Sport Live UA 1
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/92551/hlsx/pl.m3u8
+#EXTINF:0,Sport Live UA 2
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/93619/hlsx/pl.m3u8
+#EXTINF:0,Sport Live UA 3
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/91775/hlsx/pl.m3u8
+#EXTINF:0,Sport Live UA 4
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/94517/hlsx/pl.m3u8
+#EXTINF:0,Sport Live UA 5
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/96385/hlsx/pl.m3u8
+#EXTINF:0,Sport Live UA 6
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/97352/hlsx/pl.m3u8
+#EXTINF:0,Sport Live UA 7
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/97349/hlsx/pl.m3u8
+#EXTINF:0,Sport Live UA 8
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/98349/hlsx/pl.m3u8
+#EXTINF:0,Sport Live UA 9
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/99362/hlsx/pl.m3u8
+#EXTINF:0,Sport Live UA 10
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/96309/hlsx/pl.m3u8
+#EXTINF:0,Sport Live UA 11
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/98355/hlsx/pl.m3u8
+#EXTINF:0,Sport Live UA 12
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/93957/hlsx/pl.m3u8
+#EXTINF:0,Sport Live UA 13
+#EXTGRP:Спорт
+http://rr2.1ott.net/~109d517f925612d32645de28493714c271d/94986/hlsx/pl.m3u8
